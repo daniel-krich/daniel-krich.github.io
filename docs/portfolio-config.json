@@ -1,0 +1,20 @@
+{
+  "name": "Daniel Krichevsky",
+  "username": "daniel-krich",
+  "aboutMe": "<p>Focused on <strong>systems programming, networking, and turning small ideas into working tools</strong>. Strong foundation in <strong>Data Structures, OOP, and Computer Networks</strong>.</p>",
+  "education": [
+    {
+      "institution": "Afeka Tel Aviv Academic College of Engineering",
+      "program": "B.Sc., Software Engineering",
+      "period": "Nov 2025 – Nov 2029"
+    },
+    {
+      "institution": "HackerU",
+      "program": ".NET Development",
+      "period": "Nov 2021 – Mar 2023"
+    }
+  ],
+  "experience": [],
+  "linkedinUrl": "https://www.linkedin.com/in/daniel-krich/",
+  "githubUrl": "https://github.com/daniel-krich"
+}
