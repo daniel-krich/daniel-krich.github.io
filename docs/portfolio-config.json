@@ -1,11 +1,12 @@
 {
   "name": "Daniel Krichevsky",
   "username": "daniel-krich",
+  "email":"danielkrich147@gmail.com",
   "aboutMe": "<p>Focused on <strong>systems programming, networking, and turning small ideas into working tools</strong>. Strong foundation in <strong>Data Structures, OOP, and Computer Networks</strong>.</p>",
   "education": [
     {
       "institution": "Afeka Tel Aviv Academic College of Engineering",
-      "program": "B.Sc. in Software Engineering",
+      "program": "B.Sc., Software Engineering",
       "period": "Nov 2025 – Nov 2029"
     },
     {
